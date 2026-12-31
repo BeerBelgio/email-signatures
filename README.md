@@ -11,7 +11,7 @@ The signatures use table-based HTML, inline CSS, system fonts, selectable text a
 
 Edit the HTML files directly to change text, spacing, or links. Keep the image paths in `assets/` consistent with the public URLs referenced in the signatures. After changing HTML, refresh or reinstall the signature in the email client and verify it in a sent message.
 
-Rendering may vary between Apple Mail, Gmail, Outlook, and their mobile versions.
+Rendering may vary between Apple Mail, Gmail, Outlook, and their mobile versions. Repository changes are merged through pull requests; internal commits use the authorized BeerBelgio identity and are checked by the DES attribution identity gate.
 
 </details>
 
